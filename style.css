@@ -1,0 +1,136 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+/* 1. Use a more-intuitive box-sizing model */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+/* 2. Remove default margin */
+*:not(dialog) {
+  margin: 0;
+}
+
+/* 3. Enable keyword animations */
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    interpolate-size: allow-keywords;
+  }
+}
+
+body {
+  /* 4. Add accessible line-height */
+  line-height: 1.5;
+  /* 5. Improve text rendering */
+  -webkit-font-smoothing: antialiased;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Open Sans', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+/* 6. Improve media defaults */
+img, picture, video, canvas, svg {
+  display: block;
+  max-width: 100%;
+}
+
+/* 7. Inherit fonts for form controls */
+input, button, textarea, select {
+  font: inherit;
+}
+
+/* 8. Avoid text overflows */
+p, h1, h2, h3, h4, h5, h6 {
+  overflow-wrap: break-word;
+}
+
+/* 9. Improve line wrapping */
+p {
+  text-wrap: pretty;
+}
+h1, h2, h3, h4, h5, h6 {
+  text-wrap: balance;
+}
+
+/*
+  10. Create a root stacking context
+*/
+#root, #__next {
+  isolation: isolate;
+}
+
+ /* Main Styling */
+.wrapper {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    background-color: rgb(255, 255, 255);
+    gap: 1em;
+}
+
+.sign-up-image {
+    min-width: 300px;
+    background-image: url("assets/sign-up-image.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    flex: 1 1 40%;
+    border-radius: 0 50px 50px 0;
+}
+
+.form-container {
+    flex: 1 1 55%;
+    min-width: 300px;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    /* justify-content: center; */
+    background-color: #7bc185;
+    border-radius: 50px 0 0 50px;
+    padding: 0 0 0 10em;
+}
+
+.form-container h2 {
+    font-size: 2rem;
+}
+
+.form-input-fields {
+    margin: 3em 0 1.5em 0 ;
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 1em;
+}
+
+.input-group input:focus {
+    outline: none;
+    border: 1.5px solid #2ba677;
+    box-shadow: 0 2px 10px rgba( 0 0 0 / 0.1);
+}
+
+.input-group input {
+    border: none;
+    border-radius: 4px;
+    padding: 0.3em;
+    background-color: rgb(240, 240, 240);
+}
+
+.submit-btn {
+    padding: 8px 12px;
+    background-color: #2ba677;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+#password:invalid {
+    border: 1px solid #ea5044;
+}
+
+
+
+
