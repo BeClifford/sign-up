@@ -58,6 +58,9 @@ h1, h2, h3, h4, h5, h6 {
 
  /* Main Styling */
 .wrapper {
+    max-width: 90em;
+    width: calc(90% - 1rem);
+    margin: 0 auto;
     min-height: 100vh;
     display: flex;
     justify-content: center;
@@ -84,10 +87,9 @@ h1, h2, h3, h4, h5, h6 {
     min-height: 100vh;
     display: flex;
     align-items: center;
-    /* justify-content: center; */
+    justify-content: center;
     background-color: #7bc185;
     border-radius: 50px 0 0 50px;
-    padding: 0 0 0 10em;
 }
 
 .form-container h2 {
@@ -125,10 +127,35 @@ h1, h2, h3, h4, h5, h6 {
     border-radius: 5px;
     cursor: pointer;
     font-weight: 500;
+    margin-bottom: 0.5em;
+}
+
+.login-link a {
+    text-decoration: none;
+    color: #fff;
+    font-weight: 600;
 }
 
 #password:invalid {
-    border: 1px solid #ea5044;
+    border: 1.5px solid #ea5044;
+}
+
+#password:invalid:focus {
+  border: none;
+}
+
+/* Responsive Design */
+
+@media (min-width: 23.4375rem) {
+  .form-container {
+    border-radius: 50px 50px 0 0;
+  }
+}
+
+@media (min-width: 48rem) {
+    .form-container {
+      border-radius: 50px 0 0 50px;
+    }
 }
 
 
